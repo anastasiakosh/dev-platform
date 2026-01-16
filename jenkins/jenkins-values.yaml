@@ -1,0 +1,11 @@
+controller:
+  installPlugins:
+    - kubernetes:latest
+    - workflow-aggregator:latest
+    - git:latest
+    - google-container-registry-auth:latest
+  serviceType: LoadBalancer
+agent:
+  enabled: true
+  image: "jenkins/inbound-agent"
+  tag: "latest"
